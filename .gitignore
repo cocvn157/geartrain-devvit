@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-server/
+.env
+.env.*
+*.mp4
+*.webm
+demo/frames/
+.devvit/
+*.log
